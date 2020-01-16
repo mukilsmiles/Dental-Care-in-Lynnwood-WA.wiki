@@ -1,0 +1,1 @@
+Keep your dental health completely healthy with personalized dental treatments and dental care in Lynnwood, WA at Mukilteo Smiles. We use our custom “Perio Program” to recognize early signs of gum disease and treat it proactively before it advances and causes larger dental issues. https://www.smilesbythesound.com/lynnwood-wa-dentist/
